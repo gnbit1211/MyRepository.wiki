@@ -1,3 +1,5 @@
-Welcome to the MyRepository wiki!<br>
-Hello World!!<br>
+Welcome to the MyRepository wiki!
+
+Hello World!!
+
 [Next Page](Hoge)
