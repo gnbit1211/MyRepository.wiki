@@ -1,3 +1,3 @@
 Welcome to the MyRepository wiki!<br>
 Hello World!!<br>
-[Next Page](ƒeƒXƒg)
+[Next Page](Hoge)
