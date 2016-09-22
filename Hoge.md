@@ -1,2 +1,2 @@
 # Welcom Hoge Page !!
-![screen_shot01](img/eclipse001.PNG "eclilpse001_screen")
+新規ページの追加。テスト用
